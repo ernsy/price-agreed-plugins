@@ -1,7 +1,7 @@
 # Price Agreed plugin for Claude
 
 Lets Claude (chat, Cowork and Claude Code) find
-tradespeople in any country, send them one job, compare their quotes and accept one for the
+tradespeople in most countries, send them one job, compare their quotes and accept one for the
 user.
 
 ## What's inside

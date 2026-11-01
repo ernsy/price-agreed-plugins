@@ -1,13 +1,13 @@
 ---
 name: hire-a-tradesperson
-description: Use when the user wants a plumber, electrician, builder, roofer or any other tradesperson, anywhere in the world, wants quotes for a home job, or asks about quotes on a job they sent through Price Agreed.
+description: Use when the user wants a plumber, electrician, builder, roofer or any other tradesperson, in most countries, wants quotes for a home job, or asks about quotes on a job they sent through Price Agreed.
 ---
 
 # Hire a tradesperson with Price Agreed
 
 Price Agreed sends one job to up to 10 tradespeople. They reply with written
 quotes, the user picks one, and the price is agreed in writing. It works in
-every country and needs no account.
+most countries and needs no account.
 
 ## Steps
 

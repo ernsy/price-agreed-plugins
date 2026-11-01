@@ -1,7 +1,7 @@
 {
   "name": "price-agreed",
   "version": "0.1.0",
-  "description": "Find tradespeople in any country, send them one job, compare their quotes and agree a price. No account needed.",
+  "description": "Find tradespeople in most countries, send them one job, compare their quotes and agree a price. No account needed.",
   "author": {
     "name": "ELK CONSULTING LTD",
     "email": "support@priceagreed.com"
@@ -13,8 +13,7 @@
     "electrician",
     "builder",
     "quotes",
-    "home improvement",
-    "worldwide"
+    "home improvement"
   ],
   "logo": "assets/logo.svg",
   "skills": "./skills/",
