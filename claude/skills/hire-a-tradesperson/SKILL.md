@@ -21,10 +21,14 @@ most countries and needs no account.
    first, then others in the trade. With a postcode, results are businesses
    that travel that far, nearest first, and the better rated first within the
    same mile. Show a short list: business name, town, how far away, whether
-   they list that type of job, and their star rating and number of reviews.
+   they list that type of job, their star rating and number of reviews, and
+   whether they have joined.
    Ratings come only from customers whose quote was accepted through Price
    Agreed. `get_tradesperson` shows a business's recent reviews.
-   Keep `claimed_only` on; unclaimed businesses cannot receive jobs yet.
+   Results include businesses that have not joined: one only sees a job if it
+   claims its listing within 30 days, and may never do so. Tell the user that
+   before including one. If the user only wants businesses that can get the job
+   now, search with `claimed_only: true`.
 2. **Collect the job.** You need a short title for the job (3 to 60
    characters, e.g. "Fix leaking kitchen tap", no links, email addresses or phone numbers),
    the job description in the user's words, the country and postcode (or,

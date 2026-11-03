@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "price-agreed",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Find tradespeople in most countries, send them one job, compare their quotes and agree a price. No account needed.",
   "author": {
     "name": "ELK CONSULTING LTD",
