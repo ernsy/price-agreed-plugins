@@ -1,12 +1,12 @@
 {
   "name": "price-agreed",
-  "version": "0.1.0",
-  "description": "Find tradespeople in most countries, send them one job, compare their quotes and agree a price. No account needed.",
+  "version": "0.2.0",
+  "description": "Get quotes from tradespeople in the UK and most other countries: send one job to up to 10, compare their quotes and agree a price. No account needed.",
   "author": {
     "name": "ELK CONSULTING LTD",
     "email": "support@priceagreed.com",
     "url": "https://priceagreed.com"
   },
   "homepage": "https://priceagreed.com/claude",
-  "keywords": ["tradesperson", "plumber", "electrician", "builder", "quotes", "home improvement"]
+  "keywords": ["tradesperson", "tradesman", "plumber", "electrician", "gas engineer", "heating engineer", "boiler repair", "builder", "roofer", "joiner", "plasterer", "painter and decorator", "locksmith", "handyman", "kitchen fitter", "bathroom fitter", "quotes", "home improvement", "home repair", "UK", "contractor", "estimates"]
 }

@@ -1,6 +1,6 @@
 ---
 name: hire-a-tradesperson
-description: Use when the user wants a plumber, electrician, builder, roofer or any other tradesperson, in most countries, wants quotes for a home job, or asks about quotes on a job they sent through Price Agreed.
+description: Use when the user needs a tradesperson for work on their home or business (a plumber, electrician, gas or heating engineer, builder, roofer, joiner, plasterer, painter and decorator, locksmith, handyman or any other trade), wants quotes for a repair, installation or renovation such as a leaking tap, a broken boiler, a new bathroom or a roof repair, or asks about quotes on a job they sent through Price Agreed. Use it even if they don't mention Price Agreed. Based in the UK and open in most countries, including where a tradesperson is called a contractor or tradie and a quote an estimate.
 ---
 
 # Hire a tradesperson with Price Agreed
@@ -28,7 +28,8 @@ most countries and needs no account.
    Results include businesses that have not joined: one only sees a job if it
    claims its listing within 30 days, and may never do so. Tell the user that
    before including one. If the user only wants businesses that can get the job
-   now, search with `claimed_only: true`.
+   now, search with `claimed_only: true`. If nobody turns up, follow the
+   search's `next_action`.
 2. **Collect the job.** You need a short title for the job (3 to 60
    characters, e.g. "Fix leaking kitchen tap", no links, email addresses or phone numbers),
    the job description in the user's words, the country and postcode (or,

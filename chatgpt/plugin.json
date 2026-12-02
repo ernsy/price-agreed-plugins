@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "price-agreed",
-  "version": "1.0.3",
-  "description": "Find tradespeople in most countries, send them one job, compare their quotes and agree a price. No account needed.",
+  "version": "1.0.4",
+  "description": "Get quotes from tradespeople in the UK and most other countries: send one job to up to 10, compare their quotes and agree a price. No account needed.",
   "author": {
     "name": "ELK CONSULTING LTD",
     "email": "support@priceagreed.com",
@@ -11,19 +11,34 @@
   "homepage": "https://priceagreed.com/chatgpt",
   "keywords": [
     "tradesperson",
+    "tradesman",
     "plumber",
     "electrician",
+    "gas engineer",
+    "heating engineer",
+    "boiler repair",
     "builder",
     "roofer",
+    "joiner",
+    "plasterer",
+    "painter and decorator",
+    "locksmith",
+    "handyman",
+    "kitchen fitter",
+    "bathroom fitter",
     "quotes",
-    "home improvement"
+    "home improvement",
+    "home repair",
+    "UK",
+    "contractor",
+    "estimates"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Price Agreed",
         "shortDescription": "Quotes from tradespeople",
-        "longDescription": "Price Agreed helps people in most countries hire a tradesperson without ringing round. Tell ChatGPT what needs doing and where (the country, and a postcode, postal code or town), and it finds local plumbers, electricians, builders, roofers and other trades on Price Agreed. Pick up to 10 and it sends them your job in one go.\n\nTradespeople reply with a written quote. ChatGPT can fetch the quotes, cheapest first, and show you each tradesperson's note. When you choose one, it accepts that quote for you and the agreed price is recorded, so there is nothing to argue about later.\n\nYour contact details stay private while you compare. Tradespeople see the job and where it is (postcode, postal code or town), but only the one whose quote you accept gets your contact details (your email, plus your name and phone if you give them). New quotes are also emailed to you, so you can pick up where you left off on the website.\n\nNo account is needed. ChatGPT always asks you before it sends a job or accepts a price, and a new job only reaches tradespeople after you confirm it from an email Price Agreed sends you. Price Agreed takes no payments: you pay the tradesperson directly.",
+        "longDescription": "Price Agreed helps people in the UK and most other countries hire a tradesperson without ringing round. Tell ChatGPT what needs doing and where (the country, and a postcode, postal code or town), and it finds local plumbers, electricians, builders, roofers and other trades on Price Agreed. Pick up to 10 and it sends them your job in one go.\n\nTradespeople reply with a written quote. ChatGPT can fetch the quotes, cheapest first, and show you each tradesperson's note. When you choose one, it accepts that quote for you and the agreed price is recorded, so there is nothing to argue about later.\n\nYour contact details stay private while you compare. Tradespeople see the job and where it is (postcode, postal code or town), but only the one whose quote you accept gets your contact details (your email, plus your name and phone if you give them). New quotes are also emailed to you, so you can pick up where you left off on the website.\n\nNo account is needed. ChatGPT always asks you before it sends a job or accepts a price, and a new job only reaches tradespeople after you confirm it from an email Price Agreed sends you. Price Agreed takes no payments: you pay the tradesperson directly.",
         "developerName": "ELK CONSULTING LTD",
         "category": "Productivity",
         "capabilities": [
@@ -39,7 +54,7 @@
         "termsOfServiceURL": "https://priceagreed.com/terms",
         "defaultPrompt": [
           "Find me a plumber near Leeds LS6 who can fix a leaking kitchen tap.",
-          "I need an electrician in Lyon, France, to replace a fuse box.",
+          "My boiler has stopped working. Can you get me quotes from heating engineers near Manchester M20?",
           "Have any of the tradespeople quoted for my job yet?"
         ],
         "brandColor": "#0f3d32",
@@ -100,7 +115,7 @@
       },
       "publication": {
         "countries": [],
-        "release_notes": "First release: search tradespeople in most countries, send one job to up to 10, compare quotes, accept one and message the tradesperson."
+        "release_notes": "Clearer about when Price Agreed can help, and suggestions of what to try when a search finds no one."
       }
     }
   }
