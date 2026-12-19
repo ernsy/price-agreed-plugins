@@ -26,10 +26,12 @@ most countries and needs no account.
    Ratings come only from customers whose quote was accepted through Price
    Agreed. `get_tradesperson` shows a business's recent reviews.
    Results include businesses that have not joined: one only sees a job if it
-   claims its listing within 30 days, and may never do so. Tell the user that
-   before including one. If the user only wants businesses that can get the job
-   now, search with `claimed_only: true`. If nobody turns up, follow the
-   search's `next_action`.
+   claims its listing within 30 days. UK limited companies with a verified email
+   are emailed automatically when chosen so they can claim their listing and
+   quote; other businesses that have not joined are not notified automatically
+   and may never see the job. Tell the user that before including one. If the
+   user only wants businesses that can get the job now, search with
+   `claimed_only: true`. If nobody turns up, follow the search's `next_action`.
 2. **Collect the job.** You need a short title for the job (3 to 60
    characters, e.g. "Fix leaking kitchen tap", no links, email addresses or phone numbers),
    the job description in the user's words, the country and postcode (or,
